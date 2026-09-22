@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Command-line interface (CLI) for VasukiSquare AI ebook generation engine."""
 
+import utils.transport
+import utils.session
 import argparse
 import asyncio
 import logging

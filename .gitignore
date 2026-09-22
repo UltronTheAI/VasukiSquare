@@ -148,7 +148,6 @@ activemq-data/
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -215,8 +214,6 @@ marimo/_lsp/
 __marimo__/
 
 # Streamlit
-.env
-.env.local
 .env.*.local
 *.env
 !.env.example
@@ -228,3 +225,5 @@ demo_output/
 *.tmp
 dummy.txt
 artifacts
+config.bat
+node_modules
